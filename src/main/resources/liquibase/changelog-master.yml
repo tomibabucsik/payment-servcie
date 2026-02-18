@@ -1,0 +1,16 @@
+databaseChangeLog:
+  - include:
+      file: changelogs/001_create_account_table.yml
+      relativeToChangelogFile: true
+
+  - include:
+      file: changelogs/002_create_transfer_table.yml
+      relativeToChangelogFile: true
+
+  - include:
+      file: changelogs/003_create_idempotency_record_table.yml
+      relativeToChangelogFile: true
+
+  - include:
+      file: changelogs/004_create_outbox_event_table.yml
+      relativeToChangelogFile: true

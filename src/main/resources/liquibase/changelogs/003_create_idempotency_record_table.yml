@@ -1,0 +1,10 @@
+databaseChangeLog:
+  - changeSet:
+      id: 3
+      author: tomi
+      changes:
+        - sqlFile:
+            path: liquibase/seeds/003_create_idempotency_record_table.sql
+            relativeToChangelogFile: false
+            splitStatements: true
+            stripComments: true

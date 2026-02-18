@@ -1,0 +1,10 @@
+databaseChangeLog:
+  - changeSet:
+      id: 1
+      author: tomi
+      changes:
+        - sqlFile:
+            path: liquibase/seeds/001_create_account_table.sql
+            relativeToChangelogFile: false
+            splitStatements: true
+            stripComments: true
